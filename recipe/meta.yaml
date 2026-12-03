@@ -1,6 +1,6 @@
 {% set provider = "azurerm" %}
 {% set goname = "github.com/terraform-providers/terraform-provider-"+provider.lower() %}
-{% set version = "5.15.0" %}
+{% set version = "5.16.0" %}
 
 {% set name = goname.split('/')[-1] %}
 
@@ -13,7 +13,7 @@ package:
 
 source:
   url: https://{{ goname }}/archive/v{{ version }}.tar.gz
-  sha256: 2c896d27c79bb4a04326def9179865a27a70740916cb0f2bd3183c85874c0018
+  sha256: 1aa3ebe4ad369e8cad629be8e4add0e05e3f3f16042f814faf5e6ba7943ae0f3
 
 build:
   number: 0
